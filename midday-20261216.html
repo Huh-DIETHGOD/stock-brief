@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>午间市场概况</title><style>
+:root{--red:#ff6b6b;--green:#3fb950;--bg:#0d1117;--card2:#161b22;--line:#30363d;
+--ink:#e6edf3;--sub:#8b949e;--blue:#58a6ff;--gold:#d29922}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
+.wrap{max-width:860px;margin:0 auto;padding:32px 22px 64px}
+h1{font-size:26px;margin:0 0 12px;border-bottom:3px solid var(--blue);padding-bottom:14px;line-height:1.4}
+h2{font-size:19px;margin:26px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--line);color:var(--blue);line-height:1.5}
+h3{font-size:16px;margin:22px 0 9px;color:var(--ink);line-height:1.5}
+.meta{font-size:13px;color:var(--sub);margin:6px 0;padding-left:12px;border-left:3px solid var(--blue)}
+.sep{border-top:1px solid var(--line);margin:24px 0}
+p{margin:10px 0;font-size:15px;word-break:break-word;overflow-wrap:anywhere}
+b{color:#fff;font-weight:700}
+ol,ul{margin:10px 0;padding-left:26px}
+li{margin:9px 0;font-size:14.5px;word-break:break-word;overflow-wrap:anywhere}
+.tblhead{font-size:13px;color:var(--sub);border-bottom:1px solid var(--line);padding-bottom:6px;margin-top:14px}
+.tblrow{font-size:14px;margin:7px 0;padding-left:12px;border-left:2px solid var(--line)}
+.mkt{border:1px solid var(--line);border-radius:8px;padding:16px 18px;background:var(--card2)}
+.mkt-h{font-size:18px;font-weight:700;margin-bottom:12px;color:var(--ink)}
+.mkt-d{font-size:12px;color:var(--sub);font-weight:400;margin-left:8px}
+.mkt-k{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:14px;font-size:13px;color:var(--sub)}
+.mf b{font-size:15px}
+.up{color:var(--red)!important}.down{color:var(--green)!important}.flat{color:var(--sub)!important}
+.mbars{display:flex;align-items:flex-end;justify-content:space-between;gap:4px;height:150px;margin:8px 0 12px}
+.mb{flex:1;display:flex;flex-direction:column;align-items:center;height:100%}
+.mv{font-size:11px;margin-bottom:4px;font-weight:700}
+.mtrack{flex:1;width:100%;display:flex;align-items:flex-end;justify-content:center}
+.mbar{width:70%;max-width:34px;border-radius:3px 3px 0 0}
+.mbar.up{background:var(--red)}.mbar.down{background:var(--green)}.mbar.flat{background:var(--sub)}
+.ml{font-size:10.5px;color:var(--sub);margin-top:6px;white-space:nowrap;transform:rotate(-20deg);transform-origin:center}
+.mline{height:12px;border-radius:6px;overflow:hidden;display:flex;background:var(--green);margin:16px 0 8px}
+.mup{background:var(--red)}.mflat{background:var(--sub)}
+.mfoot{display:flex;justify-content:space-between;font-size:14px;font-weight:700}
+.trendwrap{border:1px solid var(--line);border-radius:8px;padding:16px 18px;background:var(--card2)}
+.trend-h{font-size:18px;font-weight:700;margin-bottom:10px;color:var(--ink)}
+.trend-d{font-size:12px;color:var(--sub);font-weight:400;margin-left:8px}
+.trend-k{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--sub);margin-bottom:8px}
+.trend-k b{font-size:15px}
+.trend{width:100%;height:auto;display:block;background:#010409;border-radius:6px}
+.trend .baseline{stroke:#8b949e;stroke-width:1;opacity:0.6}
+.trend .avg{stroke:#d29922;stroke-width:1;opacity:0.8}
+.trend .price.up{stroke:#ff6b6b;stroke-width:1.6}
+.trend .price.down{stroke:#3fb950;stroke-width:1.6}
+.trend .fill.up{fill:#ff6b6b;opacity:0.12}
+.trend .fill.down{fill:#3fb950;opacity:0.12}
+.trend .ax{font-size:10px;fill:#8b949e}
+</style></head><body><div class="wrap"><div class="mkt"><div class="mkt-h">市场概况 <span class="mkt-d">2026-12-16</span></div><div class="mkt-k"><span class="mf">涨跌分布 <b class="up">2207</b> : <b class="flat">172</b> : <b class="down">3004</b></span></div><div class="mbars"><div class="mb"><span class="mv up">28</span><div class="mtrack"><div class="mbar up" style="height:2%"></div></div><span class="ml">涨停</span></div><div class="mb"><span class="mv up">104</span><div class="mtrack"><div class="mbar up" style="height:6%"></div></div><span class="ml">涨5%以上</span></div><div class="mb"><span class="mv up">955</span><div class="mtrack"><div class="mbar up" style="height:62%"></div></div><span class="ml">涨1-5%</span></div><div class="mb"><span class="mv up">1120</span><div class="mtrack"><div class="mbar up" style="height:73%"></div></div><span class="ml">涨0-1%</span></div><div class="mb"><span class="mv flat">172</span><div class="mtrack"><div class="mbar flat" style="height:11%"></div></div><span class="ml">平盘</span></div><div class="mb"><span class="mv down">1518</span><div class="mtrack"><div class="mbar down" style="height:100%"></div></div><span class="ml">跌0-1%</span></div><div class="mb"><span class="mv down">1403</span><div class="mtrack"><div class="mbar down" style="height:92%"></div></div><span class="ml">跌1-5%</span></div><div class="mb"><span class="mv down">70</span><div class="mtrack"><div class="mbar down" style="height:4%"></div></div><span class="ml">跌5%以上</span></div><div class="mb"><span class="mv down">13</span><div class="mtrack"><div class="mbar down" style="height:2%"></div></div><span class="ml">跌停</span></div></div><div class="mline"><div class="mup" style="width:41.0%"></div><div class="mflat" style="width:3.2%"></div><div class="mdown"></div></div><div class="mfoot"><span class="up">▲ 涨 2207 家</span><span class="down">跌 3004 家 ▼</span></div></div><div class="sep"></div><div class="idxtab"><h2>主要指数（午间）</h2><p class="tblhead">指数 ｜ 最新点位 ｜ 涨跌幅</p><p class="tblrow"><b>上证指数</b>　3632.17　<span class="up">▲ 0.13%</span></p><p class="tblrow"><b>深证成指</b>　10856.52　<span class="up">▲ 0.79%</span></p><p class="tblrow"><b>创业板指</b>　2371.70　<span class="up">▲ 1.83%</span></p><p class="tblrow"><b>科创50</b>　1361.67　<span class="up">▲ 1.33%</span></p></div><div class="sep"></div><div class="trendwrap"><div class="trend-h">邮储银行（601658.SH）分时 <span class="trend-d">截至 11:30</span></div><div class="trend-k"><b class="up">+0.18% 5.54</b><span>现价 <b>5.54</b></span><span>均价 <b>5.56</b></span><span>最高 <b>5.59</b></span><span>最低 <b>5.51</b></span><span>成交 <b>4.38亿</b></span><span>换手 <b>0.11%</b></span><span>振幅 <b>1.45%</b></span></div><svg viewBox="0 0 660 240" class="trend" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"><line x1="40" y1="162.3" x2="644" y2="162.3" class="baseline" stroke-dasharray="4 4"/><polygon points="M40.0,162.3 L40.0,187.4 L45.0,162.3 L50.1,137.1 L55.1,112.0 L60.1,112.0 L65.2,112.0 L70.2,86.9 L75.2,86.9 L80.3,86.9 L85.3,86.9 L90.3,112.0 L95.4,112.0 L100.4,61.7 L105.4,86.9 L110.5,86.9 L115.5,86.9 L120.5,61.7 L125.6,61.7 L130.6,61.7 L135.6,112.0 L140.7,86.9 L145.7,86.9 L150.7,86.9 L155.8,86.9 L160.8,86.9 L165.8,86.9 L170.9,86.9 L175.9,86.9 L180.9,86.9 L186.0,112.0 L191.0,112.0 L196.0,86.9 L201.1,61.7 L206.1,86.9 L211.1,61.7 L216.2,61.7 L221.2,86.9 L226.2,86.9 L231.3,86.9 L236.3,86.9 L241.3,86.9 L246.4,86.9 L251.4,61.7 L256.4,61.7 L261.5,61.7 L266.5,61.7 L271.5,36.6 L276.6,61.7 L281.6,36.6 L286.6,36.6 L291.7,36.6 L296.7,61.7 L301.7,36.6 L306.8,36.6 L311.8,36.6 L316.8,36.6 L321.9,36.6 L326.9,61.7 L331.9,61.7 L337.0,61.7 L342.0,61.7 L347.0,61.7 L352.1,36.6 L357.1,61.7 L362.1,36.6 L367.2,36.6 L372.2,36.6 L377.2,36.6 L382.3,36.6 L387.3,36.6 L392.3,36.6 L397.4,36.6 L402.4,36.6 L407.4,36.6 L412.5,61.7 L417.5,36.6 L422.5,36.6 L427.6,61.7 L432.6,61.7 L437.6,61.7 L442.7,86.9 L447.7,61.7 L452.7,61.7 L457.8,61.7 L462.8,61.7 L467.8,36.6 L472.9,61.7 L477.9,86.9 L482.9,61.7 L488.0,86.9 L493.0,61.7 L498.0,61.7 L503.1,86.9 L508.1,112.0 L513.1,86.9 L518.2,112.0 L523.2,86.9 L528.2,112.0 L533.3,86.9 L538.3,86.9 L543.3,112.0 L548.4,112.0 L553.4,112.0 L558.4,112.0 L563.5,112.0 L568.5,112.0 L573.5,112.0 L578.6,112.0 L583.6,137.1 L588.6,112.0 L593.7,112.0 L598.7,137.1 L603.7,137.1 L608.8,137.1 L613.8,137.1 L618.8,137.1 L623.9,137.1 L628.9,112.0 L633.9,137.1 L639.0,112.0 L644.0,137.1 L40.0,162.3 644.0,162.3 Z" class="fill up"/><polyline points="40.0,187.4 45.0,162.3 50.1,137.1 55.1,112.0 60.1,112.0 65.2,112.0 70.2,86.9 75.2,86.9 80.3,86.9 85.3,86.9 90.3,112.0 95.4,112.0 100.4,61.7 105.4,86.9 110.5,86.9 115.5,86.9 120.5,61.7 125.6,61.7 130.6,61.7 135.6,112.0 140.7,86.9 145.7,86.9 150.7,86.9 155.8,86.9 160.8,86.9 165.8,86.9 170.9,86.9 175.9,86.9 180.9,86.9 186.0,112.0 191.0,112.0 196.0,86.9 201.1,61.7 206.1,86.9 211.1,61.7 216.2,61.7 221.2,86.9 226.2,86.9 231.3,86.9 236.3,86.9 241.3,86.9 246.4,86.9 251.4,61.7 256.4,61.7 261.5,61.7 266.5,61.7 271.5,36.6 276.6,61.7 281.6,36.6 286.6,36.6 291.7,36.6 296.7,61.7 301.7,36.6 306.8,36.6 311.8,36.6 316.8,36.6 321.9,36.6 326.9,61.7 331.9,61.7 337.0,61.7 342.0,61.7 347.0,61.7 352.1,36.6 357.1,61.7 362.1,36.6 367.2,36.6 372.2,36.6 377.2,36.6 382.3,36.6 387.3,36.6 392.3,36.6 397.4,36.6 402.4,36.6 407.4,36.6 412.5,61.7 417.5,36.6 422.5,36.6 427.6,61.7 432.6,61.7 437.6,61.7 442.7,86.9 447.7,61.7 452.7,61.7 457.8,61.7 462.8,61.7 467.8,36.6 472.9,61.7 477.9,86.9 482.9,61.7 488.0,86.9 493.0,61.7 498.0,61.7 503.1,86.9 508.1,112.0 513.1,86.9 518.2,112.0 523.2,86.9 528.2,112.0 533.3,86.9 538.3,86.9 543.3,112.0 548.4,112.0 553.4,112.0 558.4,112.0 563.5,112.0 568.5,112.0 573.5,112.0 578.6,112.0 583.6,137.1 588.6,112.0 593.7,112.0 598.7,137.1 603.7,137.1 608.8,137.1 613.8,137.1 618.8,137.1 623.9,137.1 628.9,112.0 633.9,137.1 639.0,112.0 644.0,137.1" class="price up" fill="none"/><polyline points="40.0,187.4 45.0,179.8 50.1,149.7 55.1,147.2 60.1,147.2 65.2,147.2 70.2,137.1 75.2,124.6 80.3,122.1 85.3,119.5 90.3,119.5 95.4,119.5 100.4,114.5 105.4,114.5 110.5,114.5 115.5,112.0 120.5,104.5 125.6,99.4 130.6,99.4 135.6,96.9 140.7,96.9 145.7,96.9 150.7,96.9 155.8,96.9 160.8,96.9 165.8,96.9 170.9,96.9 175.9,96.9 180.9,96.9 186.0,99.4 191.0,99.4 196.0,99.4 201.1,96.9 206.1,96.9 211.1,96.9 216.2,96.9 221.2,96.9 226.2,96.9 231.3,96.9 236.3,96.9 241.3,96.9 246.4,94.4 251.4,94.4 256.4,94.4 261.5,91.9 266.5,91.9 271.5,89.4 276.6,89.4 281.6,89.4 286.6,89.4 291.7,89.4 296.7,89.4 301.7,89.4 306.8,89.4 311.8,89.4 316.8,89.4 321.9,89.4 326.9,89.4 331.9,86.9 337.0,86.9 342.0,86.9 347.0,86.9 352.1,84.4 357.1,81.8 362.1,81.8 367.2,81.8 372.2,81.8 377.2,79.3 382.3,79.3 387.3,79.3 392.3,79.3 397.4,79.3 402.4,79.3 407.4,79.3 412.5,79.3 417.5,79.3 422.5,79.3 427.6,76.8 432.6,76.8 437.6,76.8 442.7,76.8 447.7,76.8 452.7,76.8 457.8,76.8 462.8,76.8 467.8,76.8 472.9,76.8 477.9,76.8 482.9,76.8 488.0,76.8 493.0,76.8 498.0,76.8 503.1,76.8 508.1,76.8 513.1,79.3 518.2,79.3 523.2,79.3 528.2,79.3 533.3,79.3 538.3,79.3 543.3,79.3 548.4,79.3 553.4,79.3 558.4,79.3 563.5,79.3 568.5,79.3 573.5,79.3 578.6,79.3 583.6,79.3 588.6,79.3 593.7,79.3 598.7,79.3 603.7,79.3 608.8,81.8 613.8,81.8 618.8,81.8 623.9,81.8 628.9,81.8 633.9,81.8 639.0,81.8 644.0,81.8" class="avg" fill="none"/><text x="40.0" y="234" class="ax">09:30</text><text x="241.3" y="234" class="ax">10:10</text><text x="442.7" y="234" class="ax">10:50</text><text x="644.0" y="234" class="ax">11:30</text></svg></div><div class="sep"></div><h1>午间市场概况 ｜ 2026-12-16</h1>
+<p class="meta"><b>截至</b>：北京时间 12:00 前后 ｜ <b>来源</b>：东方财富/华尔街见闻/央视/财新/Wind</p>
+<h2>一、上午盘面速览</h2>
+<p class="tblhead">维度 ｜ 读数 ｜ 点评</p>
+<p class="tblrow"><b>上证指数</b>　3632.17 ▲+0.13%（截至12:00） ｜ 微幅收红，权重搭台、指数窄幅震荡，早盘低开（财新：沪指开盘跌0.53%）后逐步修复</p>
+<p class="tblrow"><b>深证成指</b>　10856.52 ▲+0.79%（截至12:00） ｜ 深市明显强于沪市，成长风格占优</p>
+<p class="tblrow"><b>创业板指</b>　2371.70 ▲+1.83%（截至12:00） ｜ 领涨主要指数，弹性最大</p>
+<p class="tblrow"><b>科创50</b>　1361.67 ▲+1.33%（截至12:00） ｜ 科技方向同步走强，与创业板形成共振</p>
+<p class="tblrow"><b>涨跌家数</b>　涨2207 / 平172 / 跌3004（截至12:00） ｜ 指数红、个股跌多涨少，赚钱效应集中在少数成长权重，情绪偏“结构性”而非普涨</p>
+<p class="tblrow"><b>两市成交</b>　未检索到可核验条目 ｜ 素材未提供成交额数据，不做估算</p>
+<p class="tblrow"><b>主力资金</b>　未检索到可核验条目 ｜ 素材未提供主力净流入数据，不做估算</p>
+<p><b>一句话概括</b>：指数“沪弱深强、创强科强”，但下跌家数（3004）显著多于上涨家数（2207），属于典型<b>权重与成长拉指数、多数个股承压</b>的分化格局。</p>
+<h2>二、板块与热点（上午领涨/领跌）</h2>
+<p class="meta">说明：素材未提供申万行业涨跌幅排行，以下方向依据资讯素材与指数结构推断，<b>板块涨跌幅数字未检索到可核验条目</b>。</p>
+<p class="tblhead">方向 ｜ 依据（素材） ｜ 盘面映射</p>
+<p class="tblrow"><b>AI/大模型应用（偏强）</b>　火山引擎原动力大会：豆包世界模型 Seed-World 1.0 Preview 亮相；视频生成模型 Seedance 2.6 发布，本周上线旗舰版与 Flash 版（华尔街见闻，12-16） ｜ 与创业板指▲+1.83%、科创50▲+1.33%的强势结构相呼应</p>
+<p class="tblrow"><b>半导体/存储链（偏强）</b>　SK海力士股价上涨3%，扭转早前跌势（华尔街见闻）；纳斯达克100期货涨幅扩大至1%（华尔街见闻） ｜ 外围科技情绪回暖，对A股科技风险偏好形成支撑</p>
+<p class="tblrow"><b>卫星/通信（事件驱动）</b>　11:21 力箭一号遥十六成功发射中国移动03星、泰景六号卫星（央视新闻，12-16） ｜ 商业航天、卫星通信方向具备盘中事件催化</p>
+<p class="tblrow"><b>银行（中性偏稳）</b>　18家银行被罚（央视新闻）；金融监管总局明确明年重点工作“长牙带刺”（央视新闻）；银行提前启动年终奖理财营销（央视新闻） ｜ 邮储银行仅▲+0.18%，明显跑输创业板，符合银行股低波动特征</p>
+<p class="tblrow"><b>保险（承压线索）</b>　代理人7年蒸发700万、AI补位撞监管红线；分红险占比超九成、价值率持续探底（央视新闻） ｜ 负债端与价值率压力被媒体集中讨论，需留意情绪面扰动</p>
+<p><b>外围与宏观背景</b>：习近平主席当地时间12月15日晚在迈阿密出席特朗普举行的晚宴，两国元首达成重要共识（新华社，经华尔街见闻转引）——对风险偏好偏正面；纽约联储行长威廉姆斯称2027年美国应继续收紧货币政策、高盛将美联储加息预测提前至2027年1月（华尔街见闻/财新）——对全球流动性偏紧的中期约束仍在。</p>
+<h2>三、邮储银行（601658.SH）专析</h2>
+<p class="tblhead">维度 ｜ 读数 ｜ 解读</p>
+<p class="tblrow"><b>现价/涨跌</b>　5.54元，▲+0.18%（截至12:00） ｜ 相对昨收5.53元微涨0.01元，涨幅显著弱于创业板指▲+1.83%</p>
+<p class="tblrow"><b>日内走势</b>　开5.52 / 高5.59 / 低5.51 / 均价5.56（截至12:00） ｜ 低开后冲高至5.59，随后回落至均价下方，现价5.54低于均价5.56，属<b>冲高回落、均价下方运行</b></p>
+<p class="tblrow"><b>量能</b>　成交额4.38亿 / 换手率0.11%（截至12:00） ｜ 换手极低，属大盘银行股常态；素材未提供昨日同期数据，<b>放量/缩量对比未检索到可核验条目</b></p>
+<p class="tblrow"><b>关键位</b>　均价5.56（压力）/ 昨收5.53（支撑）/ 日内低5.51（强支撑） ｜ 现价5.54夹在昨收与均价之间，振幅1.45%</p>
+<p><b>分时样本还原</b>（来源：素材分时样本）：</p>
+<p class="tblhead">时间 ｜ 09:30 ｜ 09:50 ｜ 10:10 ｜ 10:30 ｜ 10:50 ｜ 11:10 ｜ 11:30</p>
+<p class="tblrow"><b>价格</b>　5.52 ｜ 5.56 ｜ 5.56 ｜ 5.57 ｜ 5.56 ｜ 5.55 ｜ 5.54</p>
+<p>形态判断：开盘5.52快速拉至5.56后横盘，10:30触及5.57为上午次高（日内最高5.59出现在此前冲高段），此后<b>逐级回落</b>：5.56→5.55→5.54，呈现“早盘冲高、午前走弱”的<b>重心下移</b>形态，且11:30收在日内均价5.56之下。</p>
+<p><b>后续走向研判</b>（银行股波动小，更看股息与资金面，不夸大波动）：</p>
+<p class="tblhead">情景 ｜ 触发条件 ｜ 数字依据 ｜ 午后路径</p>
+<p class="tblrow"><b>乐观</b>　午后重回均价上方并站稳 ｜ 站上5.56、进而挑战日内高5.59 ｜ 若大盘成长风格延续且银行获资金回流，有望收在5.56–5.59区间</p>
+<p class="tblrow"><b>中性</b>　围绕昨收窄幅震荡 ｜ 5.53–5.56区间反复 ｜ 最可能情景：换手仅0.11%、振幅1.45%，缺乏方向性动能，收平或微涨微跌</p>
+<p class="tblrow"><b>谨慎</b>　跌破昨收5.53 ｜ 下探5.51日内低点 ｜ 若银行板块受“18家银行被罚”“监管长牙带刺”情绪压制，可能回补至5.51附近，但下行空间受低估值与股息支撑限制</p>
+<p><b>提示</b>：邮储银行上午振幅仅1.45%、换手0.11%，属典型低波动大盘银行股；其走势更多取决于<b>股息吸引力与机构资金面</b>，而非日内博弈，不宜以成长股波动框架解读。</p>
+<h2>四、午后关注点</h2>
+<p class="tblhead"># ｜ 关注点 ｜ 具体依据/时点</p>
+<p class="tblrow"><b>1</b>　成长风格能否延续 ｜ 创业板指▲+1.83%、科创50▲+1.33%为上午主线，午后若回落需警惕指数与个股分化加剧（涨2207 vs 跌3004）</p>
+<p class="tblrow"><b>2</b>　AI/大模型产业链发酵 ｜ 火山引擎大会 Seed-World 1.0 Preview、Seedance 2.6 发布（华尔街见闻，12-16），关注午后相关方向资金是否持续流入</p>
+<p class="tblrow"><b>3</b>　银行板块消息面消化 ｜ 18家银行被罚、金融监管总局“长牙带刺”表态（央视新闻）；观察邮储银行能否收复均价5.56</p>
+<p class="tblrow"><b>4</b>　外围情绪传导 ｜ 纳斯达克100期货▲1%、标普500期货▲0.7%（华尔街见闻）；SK海力士▲3%，关注科技风险偏好持续性</p>
+<p class="tblrow"><b>5</b>　收盘前博弈与成交验证 ｜ 两市成交额与主力资金数据素材未提供，<b>未检索到可核验条目</b>；建议以收盘后官方数据核实上午分化格局是否延续</p>
+<h2>五、口径与风险提示</h2>
+<p class="tblhead"># ｜ 提示</p>
+<p class="tblrow"><b>1</b>　午间为盘中数据（截至12:00前后），收盘前仍会变化，指数与个股读数以收盘为准</p>
+<p class="tblrow"><b>2</b>　两市成交额、主力净流入、板块涨跌幅排行等素材未提供，均标注“未检索到可核验条目”，未做任何估算或替代</p>
+<p class="tblrow"><b>3</b>　板块方向为依据资讯素材与指数结构的推断，非官方行业涨幅数据，仅供参考</p>
+<p class="tblrow"><b>4</b>　邮储银行分时样本为离散时点（09:30–11:30），非逐笔成交，形态判断存在时点误差</p>
+<p class="tblrow"><b>5</b>　涨跌家数（涨2207/跌3004）与指数普涨并存，说明市场分化明显，个股体验可能弱于指数表现</p>
+<p><b>免责声明</b>：以上内容基于公开数据，仅供参考，不构成投资建议。市场有风险，投资需谨慎。</p></div></body></html>
